@@ -1,0 +1,73 @@
+#plans-content {
+  flex-direction: column;
+  justify-content: flex-start;
+}
+#selected-plans-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-content: flex-start;
+  gap: 1rem;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.plan {
+  position: relative;
+  padding: 1.25rem;
+  border-radius: 16px;
+  background-color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.plan .badge {
+  position: absolute;
+  font-size: 11px;
+  top: 0;
+  left: 20px;
+  display: block;
+  padding: 6px 14px;
+  color: white;
+  border-radius: 0px 0px 8px 8px;
+  font-weight: 700;
+}
+
+.holidays-badge {
+  background-color: #11B981;
+}
+
+.weekends-badge {
+  background-color: #F59E0B;
+}
+
+.events-badge {
+  background-color: #A855F7;
+}
+
+.plan h4 {
+  margin-top: 1.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.plan div {
+  display: flex;
+  gap: 8px;
+  font-size: 13px;
+  color: rgb(100, 116, 139);
+  line-height: 20.8px;
+  margin-bottom: 8px;
+}
+
+.plan button {
+  margin-top: 8px;
+  width: 100%;
+  border-radius: 8px;
+  padding: 10px;
+  background-color: #FEF2F2;
+  color: rgb(220, 38, 38);
+  transition: all 0.3s ease;
+}
+.plan button:hover {
+  background-color: #FEE2E2;
+}
